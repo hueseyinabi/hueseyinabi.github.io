@@ -1,6 +1,6 @@
 ## Hi there 🤓
 
-My name is Hüseyin. I like medicine, neuroscience and statistics. 
+My name is Hüseyin. I like medicine and technology. 
 
 ## apps
 
